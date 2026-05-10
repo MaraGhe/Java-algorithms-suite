@@ -36,10 +36,10 @@ In this problem, it is not necessary to actually perform the moves; we can just 
     *   **Total Complexity = $O(n \log n)$**
 *   **Space Complexity = $O(n)$**
 
-**Date de intrare (nostory.in)**:
+**Input data (nostory.in)**:
 First line: $T$ (the subtask being solved). Second line: $N$ (for subtask 1) or $N$ and $K$ (for subtask 2). Lines 3 and 4: The two lists $A$ and $B$.
 
-**Date de iesire (nostory.out)**:
+**Output data (nostory.out)**:
 The maximum score that can be obtained.
 
 ---
@@ -56,10 +56,10 @@ At each recursive step, the Walsh matrix is divided into four quadrants. Se dete
 *   At each step, $n$ is divided by 2 => **Time Complexity = $O(\log n)$**
 *   The matrix is not actually created => **Space Complexity = $O(1)$**
 
-**Date de intrare (walsh.in)**:
+**Input data (walsh.in)**:
 First line: Dimension $N$. Second line: Number of pairs $K$. Following $K$ lines: Pairs $(x, y)$.
 
-**Date de iesire (walsh.out)**:
+**Output data (walsh.out)**:
 $K$ lines, each containing the value at the requested coordinates.
 
 ---
@@ -86,10 +86,10 @@ Therefore, $pos(n+1) = pos(n) + pos(n-1) =$ the $(n+1)$-th number in the Fibonac
 *   **Total Space Complexity = $O(n)$**
 *   **Total Time Complexity = $O(n)$**
 
-**Date de intrare (badgpt.in)**:
+**Input data (badgpt.in)**:
 A single line containing the compressed string.
 
-**Date de iesire (badgpt.out)**:
+**Output data (badgpt.out)**:
 The number of distinct possible original strings, modulo $10^9 + 7$.
 
 ---
@@ -110,10 +110,10 @@ We call the cost of a city the number of merchants needed to activate it. Two de
     *   Binary search in `findPositionDivEtImp` -> $O(\log n)$
     *   **Total Time Complexity = $O(n^2)$**
 
-**Date de intrare (regele.in)**:
+**Input data (regele.in)**:
 First line: Number of cities $N$. Second line: $N$ sorted coordinates. Third line: Number of questions $Q$. Following $Q$ lines: Number of merchants $M$.
 
-**Date de iesire (regele.out)**:
+**Output data (regele.out)**:
 $Q$ lines, each containing the maximum $X$ for that query.
 
 ---
@@ -130,10 +130,10 @@ For a graph to be valid, it must not have more than one root and distances must 
 *   **Time Complexity = $O(n)$** 
 *   **Space Complexity = $O(n)$**
 
-**Date de intrare (p1.in)**:
+**Input data (p1.in)**:
 First line: Integer $N$. Second line: $N$ integers representing the desired distances.
 
-**Date de iesire (p1.out)**:
+**Output data (p1.out)**:
 First line: Number of edges $M$, or -1 if no such graph exists. Following $M$ lines: Pairs of integers representing the edges.
 
 ---
@@ -150,8 +150,8 @@ The algorithm uses BFS to find optimal areas. BFS is applied starting from each 
 *   **Time Complexity = $O(N \times M^2)$**
 *   **Space Complexity = $O(N \times M)$**
 
-**Date de intrare (p2.in)**:
+**Input data (p2.in)**:
 First line: $N, M, K$. Following $N$ lines: $M$ integers representing cell values.
 
-**Date de iesire (p2.out)**:
+**Output data (p2.out)**:
 The maximum area found.
